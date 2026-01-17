@@ -1,0 +1,7 @@
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\bin\Debug\calculadoraRankeada.exe.config
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\bin\Debug\calculadoraRankeada.exe
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\bin\Debug\calculadoraRankeada.pdb
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\obj\Debug\calculadoraRankeada.csproj.AssemblyReference.cache
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\obj\Debug\calculadoraRankeada.csproj.CoreCompileInputs.cache
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\obj\Debug\calculadoraRankeada.exe
+C:\Users\55169\Desktop\Desafio DIO\desafioDio\calculadoraRankeada\obj\Debug\calculadoraRankeada.pdb
